@@ -1,3 +1,17 @@
+<a name="1.17.2"></a>
+## 1.17.2 (2026-11-30)
+
+
+#### Deps
+
+* **deps:**
+  *  update dependency hashicorp/terraform to v1.17.2 ([a7b36d24](https://github.com/hseagle2015/docker-terraform-ci/commit/a7b36d24ec200acebacb23c2b927347f5d6251f1))
+  *  update dependency terraform-docs/terraform-docs to v0.25.1 ([5a0a10bc](https://github.com/hseagle2015/docker-terraform-ci/commit/5a0a10bc22d9ca8bd6653f50fb98ef7e26f80fe2))
+  *  update dependency terraform-linters/tflint to v0.66.0 ([4f9ee5ec](https://github.com/hseagle2015/docker-terraform-ci/commit/4f9ee5ec9b44d2b30e31c37ba4b3fb744861952a))
+  *  update debian docker tag to v13.8 ([4ca45360](https://github.com/hseagle2015/docker-terraform-ci/commit/4ca45360c501a8a6fc349cba074847ba6e0611c7))
+
+
+
 <a name="1.17.1"></a>
 ## 1.17.1 (2026-10-30)
 
